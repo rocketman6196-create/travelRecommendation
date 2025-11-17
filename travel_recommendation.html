@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom - Discover Your Next Adventure</title>
+    <link rel="stylesheet" href="travel_recommendation.css">
+    <!-- Font Awesome for social media icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">✈</span>
+                <h1>TravelBloom</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="nav-link" data-page="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-page="about">About Us</a></li>
+                <li><a href="#" class="nav-link" data-page="contact">Contact Us</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search destinations...">
+                <button class="search-btn">Search</button>
+                <button class="reset-btn">Reset</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <section id="home" class="page active">
+        <div class="home-section">
+            <div class="container">
+                <div class="home-content">
+                    <h1>Discover Your Next Adventure</h1>
+                    <p>TravelBloom helps you find the perfect destinations based on your preferences. Whether you're looking for beautiful beaches, historic temples, or vibrant cities, we have recommendations for you.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Recommendations Section on Home Page -->
+        <div class="recommendations-section">
+            <div class="container">
+                <h2 class="section-title">Popular Destinations</h2>
+                <div class="recommendations-grid" id="recommendations-container">
+                    <!-- Recommendations will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Page -->
+    <section id="about" class="page">
+        <div class="about-section">
+            <div class="container">
+                <h2 class="section-title">About Us</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>TravelBloom is a passionate team of travel enthusiasts dedicated to helping you discover the world's most beautiful destinations. Our mission is to provide personalized travel recommendations that match your interests and preferences.</p>
+                        <p>With years of experience in the travel industry, we've curated a collection of stunning locations that we believe every traveler should experience at least once in their lifetime.</p>
+                    </div>
+                    
+                    <div class="team-section">
+                        <h2 class="section-title">Our Team</h2>
+                        <div class="team-grid">
+                            <div class="team-member">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Doe" class="member-photo">
+                                <h3 class="member-name">John Doe</h3>
+                                <p class="member-role">CEO & Founder</p>
+                            </div>
+                            <div class="team-member">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Jane Smith" class="member-photo">
+                                <h3 class="member-name">Jane Smith</h3>
+                                <p class="member-role">Travel Expert</p>
+                            </div>
+                            <div class="team-member">
+                                <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Michael Brown" class="member-photo">
+                                <h3 class="member-name">Michael Brown</h3>
+                                <p class="member-role">Destination Curator</p>
+                            </div>
+                            <div class="team-member">
+                                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sarah Johnson" class="member-photo">
+                                <h3 class="member-name">Sarah Johnson</h3>
+                                <p class="member-role">Customer Relations</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Page -->
+    <section id="contact" class="page">
+        <div class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 TravelBloom. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="travel_recommendation.js"></script>
+    
+</body>
+</html>
